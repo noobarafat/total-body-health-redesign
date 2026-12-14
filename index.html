@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Total Body Health · Integrative clinic in Wimbledon Village (redesign concept)</title>
+<meta name="description" content="Homepage redesign concept for Total Body Health, an integrative clinic in Wimbledon Village. Prepared by BuildSign.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E2A23; --ink-2:#2F5A4B; --text:#1B2B26; --muted:#4A5A54;
+  --ground:#F7F6F2; --sand:#EFEBE3; --sand-2:#E4E1D8; --sage:#DCE6DF;
+  --gold:#8A5F17; --gold-light:#D9B877; --line:#E4E1D8; --white:#FFFFFF;
+  --on-dark:#E7EFEA; --on-dark-muted:#B9CCC2;
+  --radius-lg:32px; --radius:24px;
+  --serif:'Instrument Serif',Georgia,serif; --sans:Inter,system-ui,-apple-system,sans-serif;
+  --pad-y:clamp(72px,9vw,128px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--ink)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-0.01em;color:var(--ink);line-height:1.08}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h2{font-size:clamp(38px,4.4vw,60px)}
+.lead{font-size:clamp(17px,1.4vw,19px);color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s ease,background .2s ease,color .2s ease,border-color .2s ease;font-family:inherit}
+.btn:hover{transform:translateY(-1px)}
+.btn-dark{background:var(--ink);color:var(--white)}
+.btn-dark:hover{background:var(--ink-2);color:var(--white)}
+.btn-line{border-color:#C9CFC6;color:var(--ink);background:transparent}
+.btn-line:hover{border-color:var(--ink)}
+.btn-light{background:var(--white);color:var(--ink)}
+.btn svg{width:18px;height:18px}
+.link{font-weight:600;font-size:15px;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.link span{transition:transform .2s ease}
+.link:hover span{transform:translateX(4px)}
+
+/* concept bar */
+.concept{background:#1B1B18;color:#E9E6DD;font-size:13px;text-align:center;padding:9px 16px}
+.concept a{color:var(--gold-light)}
+
+/* top bar */
+.topbar{background:var(--ink);color:var(--sage);font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+
+/* header */
+.header{position:sticky;top:0;z-index:50;background:rgba(247,246,242,.88);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s ease, box-shadow .3s ease}
+.header.scrolled{border-bottom-color:var(--line);box-shadow:0 8px 30px rgba(14,42,35,.06)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
+.logo img{height:62px;width:auto}
+.nav{display:flex;gap:30px;font-size:15px;font-weight:500}
+.nav a{text-decoration:none;position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav a:hover::after{transform:scaleX(1)}
+.header-cta{display:flex;align-items:center;gap:18px}
+.header-cta .phone{font-weight:600;font-size:15px;text-decoration:none}
+.header-cta .btn{min-height:46px;padding:0 22px;font-size:15px}
+.menu-btn{display:none;width:46px;height:46px;border-radius:999px;border:1px solid #C9CFC6;background:var(--white);align-items:center;justify-content:center;cursor:pointer;padding:0}
+.mobile-nav{display:none}
+
+/* hero */
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(64px,8vw,104px)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,5vw,72px);align-items:center}
+.hero-copy{display:flex;flex-direction:column;gap:28px}
+.hero h1{font-size:clamp(46px,6.2vw,88px);line-height:1}
+.hero h1 em{color:var(--ink-2)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.proof{display:flex;flex-wrap:wrap;align-items:center;gap:22px 28px;padding-top:6px}
+.rating{display:flex;align-items:center;gap:12px}
+.rating b{font-family:var(--serif);font-weight:400;font-size:44px;line-height:1;color:var(--ink)}
+.stars{color:var(--gold);letter-spacing:2px}
+.small{font-size:13px;line-height:1.4;color:var(--muted)}
+.vline{width:1px;height:42px;background:#D8D5CC}
+.press b{display:block;font-family:var(--serif);font-weight:400;font-size:24px;color:var(--ink)}
+.hero-media{position:relative}
+.hero-media img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:66% center;border-radius:var(--radius-lg);background:var(--sage)}
+.float{position:absolute;background:var(--white);border-radius:20px;padding:16px 18px;display:flex;align-items:center;gap:14px;box-shadow:0 18px 40px rgba(14,42,35,.16)}
+.float.f1{left:-28px;bottom:36px;max-width:290px}
+.float.f2{right:-18px;top:32px;padding:14px 18px}
+.float svg{flex:none}
+.float p{font-size:14px;line-height:1.45}
+.float strong{color:var(--ink)}
+
+/* trust strip */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white)}
+.strip ul{list-style:none;margin:0 auto;padding:22px 24px;max-width:1240px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px;font-size:14.5px;font-weight:500;color:var(--ink)}
+.strip li{display:flex;align-items:center;gap:10px}
+.strip svg{width:20px;height:20px;flex:none}
+
+/* audience */
+.audience{background:var(--sand)}
+.audience .wrap{padding-top:clamp(64px,7vw,88px);padding-bottom:clamp(64px,7vw,88px);display:grid;grid-template-columns:1fr 3fr;gap:48px}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.col{border-top:1px solid #C9C3B5;padding-top:22px;display:flex;flex-direction:column;gap:10px}
+.col h3{font-size:28px}
+.col p{font-size:15px;color:var(--muted)}
+
+/* section head */
+.section{padding:var(--pad-y) 0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:52px}
+.head > div{display:flex;flex-direction:column;gap:16px;max-width:660px}
+
+/* therapy cards */
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.tcard{background:var(--white);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s ease, box-shadow .3s ease}
+.tcard:hover{transform:translateY(-4px);box-shadow:0 24px 48px rgba(14,42,35,.10)}
+.tcard .img{overflow:hidden;aspect-ratio:4/3;background:var(--sage)}
+.tcard img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.tcard:hover img{transform:scale(1.04)}
+.tcard .body{padding:28px;display:flex;flex-direction:column;gap:12px;flex:1}
+.tcard h3{font-size:31px}
+.tcard p{font-size:15px;color:var(--muted)}
+.tcard .link{margin-top:auto;padding-top:8px}
+
+/* founders */
+.founders{background:var(--ink);color:var(--on-dark)}
+.founders .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,80px);align-items:center;padding-top:var(--pad-y);padding-bottom:var(--pad-y)}
+.founders img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:55% center;border-radius:var(--radius-lg)}
+.founders .copy{display:flex;flex-direction:column;gap:24px}
+.founders .eyebrow{color:var(--gold-light)}
+.founders blockquote{margin:0;font-family:var(--serif);font-size:clamp(36px,3.8vw,54px);line-height:1.1;color:var(--white)}
+.founders p{color:var(--on-dark-muted);font-size:17px}
+.sig{display:flex;align-items:center;gap:14px;padding-top:4px}
+.sig span{display:block;width:40px;height:1px;background:var(--gold-light)}
+.sig b{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--white)}
+
+/* support */
+.cards4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.scard{display:flex;flex-direction:column;gap:16px;text-decoration:none}
+.scard .img{overflow:hidden;border-radius:var(--radius);aspect-ratio:1/1;background:var(--sand-2)}
+.scard img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.scard:hover img{transform:scale(1.05)}
+.scard h3{font-size:26px}
+
+/* steps */
+.steps-sec{background:var(--sand)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.steps li{border-top:1px solid #C9C3B5;padding-top:24px;display:flex;flex-direction:column;gap:14px}
+.steps .num{font-family:var(--serif);font-size:68px;line-height:1;color:var(--gold)}
+.steps h3{font-size:30px}
+.steps p{font-size:15px;color:var(--muted)}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.review{margin:0;background:var(--white);border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:22px}
+.review blockquote{margin:0;font-family:var(--serif);font-size:27px;line-height:1.28;color:var(--ink)}
+.review figcaption{display:flex;align-items:center;gap:12px;margin-top:auto;font-size:15px;font-weight:600}
+.review figcaption small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.avatar{width:48px;height:48px;border-radius:999px;object-fit:cover;flex:none}
+.avatar.txt{background:var(--sage);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:20px;color:var(--ink)}
+.big-rating{display:flex;align-items:center;gap:14px}
+.big-rating .stars{font-size:24px;letter-spacing:4px}
+
+/* principles */
+.principles{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.principles .wrap{padding-top:64px;padding-bottom:64px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.principles h3{font-size:27px;margin-bottom:8px}
+.principles p{font-size:14.5px;color:var(--muted)}
+
+/* media */
+.mcard{text-decoration:none;border-radius:28px;padding:32px;min-height:250px;display:flex;flex-direction:column;gap:14px;background:var(--sand);transition:transform .3s ease}
+.mcard:hover{transform:translateY(-4px)}
+.mcard.dark{background:var(--ink)}
+.mcard .eyebrow{font-size:12px}
+.mcard.dark .eyebrow{color:var(--gold-light)}
+.mcard h3{font-size:30px;line-height:1.15}
+.mcard.dark h3,.mcard.dark .link{color:var(--white)}
+.mcard .link{margin-top:auto}
+
+/* booking */
+.book{padding:0 clamp(16px,2vw,24px) var(--pad-y)}
+.book-box{max-width:1240px;margin:0 auto;background:var(--ink);border-radius:40px;padding:clamp(28px,6vw,80px);display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.book-box h2{font-size:clamp(40px,4.6vw,66px);color:var(--white)}
+.book-copy{display:flex;flex-direction:column;gap:20px}
+.book-copy p{color:var(--on-dark-muted);font-size:17px}
+.book-copy a{color:var(--white);font-weight:600}
+.ticks{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:10px;color:var(--on-dark)}
+.ticks li{display:flex;gap:10px;align-items:center;font-size:15px}
+form{background:var(--ground);border-radius:28px;padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--ink)}
+input,select{font:inherit;font-size:15px;font-weight:400;padding:14px;border:1px solid #C9CFC6;border-radius:12px;background:var(--white);color:var(--text);width:100%}
+input:focus,select:focus{outline:2px solid var(--ink-2);outline-offset:1px;border-color:transparent}
+.full{grid-column:1/-1}
+form .btn{width:100%}
+.form-note{font-size:13px;color:var(--muted);text-align:center}
+.form-done{display:none;grid-column:1/-1;background:var(--sage);border-radius:12px;padding:14px;font-size:14px;color:var(--ink)}
+
+/* footer */
+footer{background:var(--sand)}
+footer .wrap{padding-top:72px;padding-bottom:32px;display:flex;flex-direction:column;gap:48px}
+.fcols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
+.fcols h3{font-size:23px;margin-bottom:10px}
+.fcols p,.fcols a{font-size:15px;color:var(--muted)}
+.fcols a{text-decoration:none}
+.fcols a:hover{color:var(--ink)}
+.fcols .logo img{height:84px}
+.socials{display:flex;gap:16px;margin-top:6px}
+.fbottom{border-top:1px solid #D8D2C4;padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease, transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* tablet */
+@media (max-width:1024px){
+  .nav{gap:20px}
+  .header-cta .phone{display:none}
+  .cards4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .principles .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fcols{grid-template-columns:1fr 1fr}
+  .float.f1{left:16px}
+  .float.f2{right:16px}
+}
+/* phone */
+@media (max-width:860px){
+  .nav,.header-cta .btn{display:none}
+  .menu-btn{display:inline-flex}
+  .header .wrap{height:72px}
+  .logo img{height:50px}
+  .mobile-nav.open{display:flex;flex-direction:column;gap:4px;padding:8px 24px 24px;border-top:1px solid var(--line)}
+  .mobile-nav a{text-decoration:none;font-family:var(--serif);font-size:30px;padding:8px 0;color:var(--ink)}
+  .mobile-nav .btn{margin-top:12px;font-family:var(--sans);font-size:16px;color:var(--white)}
+  .topbar .addr{display:none}
+  .hero .wrap,.founders .wrap,.book-box{grid-template-columns:1fr}
+  .hero-ctas .btn{flex:1 1 100%}
+  .float.f1{left:12px;right:12px;bottom:12px;max-width:none}
+  .float.f2{display:none}
+  .hero-media img{aspect-ratio:5/6}
+  .strip ul{justify-content:flex-start;display:grid;grid-template-columns:1fr 1fr}
+  .audience .wrap{grid-template-columns:1fr;gap:28px}
+  .cols3,.cards3,.steps,.reviews{grid-template-columns:1fr}
+  .head{margin-bottom:36px}
+  .scard h3{font-size:21px}
+  .cards4{gap:20px 14px}
+  form{grid-template-columns:1fr}
+  .fcols{grid-template-columns:1fr}
+  .wrap{padding:0 20px}
+}
+</style>
+</head>
+<body>
+
+<div class="concept">Redesign concept by <strong>BuildSign</strong> for Total Body Health. Not the official website. <a href="https://www.total-body-health.com/" rel="nofollow">Visit the current site</a></div>
+
+<div class="topbar"><div class="wrap"><span>Open Monday to Friday, 9am to 6pm. Weekends by arrangement.</span><span class="addr">30 Homefield Road, Wimbledon Village, SW19 4QF</span></div></div>
+
+<header class="header" id="header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Total Body Health home"><img src="assets/logo.png" alt="Total Body Health" width="96" height="62"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#therapies">Therapies</a>
+      <a href="#support">Support therapies</a>
+      <a href="#about">Our story</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a class="phone" href="tel:+442080900995">020 8090 0995</a>
+      <a class="btn btn-dark" href="#book">Book a free call</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E2A23" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="#therapies">Therapies</a>
+    <a href="#support">Support therapies</a>
+    <a href="#about">Our story</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Contact</a>
+    <a class="btn btn-dark" href="#book">Book a free 10-minute call</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Integrative clinic · Wimbledon Village</p>
+      <h1>Unlock your body's <em>natural</em> healing potential</h1>
+      <p class="lead" style="max-width:540px">Hyperbaric oxygen, light and bioresonance therapy, combined with compassionate, personal care. We look for the root cause, not just the symptoms.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-dark" href="#book">Book your free 10-minute call</a>
+        <a class="btn btn-line" href="#therapies">Explore therapies</a>
+      </div>
+      <div class="proof">
+        <div class="rating"><b>4.9</b><span class="small"><span class="stars">★★★★★</span><br>Client rating</span></div>
+        <div class="vline" aria-hidden="true"></div>
+        <div class="press small">As seen in<b>Daily Mail</b></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="assets/hero.jpg" alt="Tony Courtney Brown in the Total Body Health clinic" width="1400" height="1050" fetchpriority="high">
+      <div class="float f1">
+        <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2F5A4B" stroke-width="1.5"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4M8.5 14.5l2.2 2.2 4.8-4.8"/></svg>
+        <p><strong>Free 10-minute consultation</strong><br><span style="color:var(--muted)">No pressure, no obligation</span></p>
+      </div>
+      <div class="float f2"><p><span class="stars">★★★★★</span><br><strong>4.9/5</strong> <span style="color:var(--muted)">from our clients</span></p></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <ul>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="#2F5A4B" stroke-width="1.6" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg>4.9/5 client rating</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="#2F5A4B" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10M7 13h6"/></svg>As seen in the Daily Mail</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="#2F5A4B" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Free 10-minute consultation</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="#2F5A4B" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Wimbledon Village, SW19</li>
+  </ul>
+</div>
+
+<section class="audience">
+  <div class="wrap">
+    <h2 class="h2 reveal" style="font-size:clamp(36px,3.6vw,46px)">Is this for you?</h2>
+    <div class="cols3">
+      <div class="col reveal"><h3>Ongoing health struggles</h3><p>You've tried many things and want a fresh, whole-body approach.</p></div>
+      <div class="col reveal"><h3>Burnt out</h3><p>Low energy, poor sleep and stress that won't let go.</p></div>
+      <div class="col reveal"><h3>Fitness and recovery</h3><p>Training hard, or recovering from injury or surgery.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="therapies">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><p class="eyebrow">Wellness therapies</p><h2 class="h2">Therapies that work with your body, not against it</h2></div>
+      <a class="link" href="#book">Not sure which? Ask us <span>→</span></a>
+    </div>
+    <div class="cards3">
+      <article class="tcard reveal"><div class="img"><img src="assets/hbot.jpg" alt="Private hyperbaric oxygen chamber in the clinic" loading="lazy"></div><div class="body"><h3>Hyperbaric oxygen therapy</h3><p>Relaxed sessions in a private, individual chamber, breathing oxygen at higher pressure.</p><a class="link" href="#book">Learn more <span>→</span></a></div></article>
+      <article class="tcard reveal"><div class="img"><img src="assets/bioresonance.jpg" alt="Bioresonance therapy room" loading="lazy"></div><div class="body"><h3>Bioresonance therapy</h3><p>A gentle, non-invasive therapy at the heart of our recovery and pain relief plans.</p><a class="link" href="#book">Learn more <span>→</span></a></div></article>
+      <article class="tcard reveal"><div class="img"><img src="assets/red-light.jpg" alt="Red light therapy bed" loading="lazy"></div><div class="body"><h3>Light therapy</h3><p>Full-body red light sessions, often combined with other therapies in your plan.</p><a class="link" href="#book">Learn more <span>→</span></a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="founders" id="about">
+  <div class="wrap">
+    <img class="reveal" src="assets/founders.jpg" alt="Founders Tony and Anoma Courtney Brown" loading="lazy">
+    <div class="copy reveal">
+      <p class="eyebrow">A welcome from our founders</p>
+      <blockquote>"Your body already knows how to heal. Our job is to help it."</blockquote>
+      <p>Tony Courtney Brown knows chronic illness from the inside. After a period of serious ill health, a holistic approach helped him recover. With his wife Anoma, he built Total Body Health so others could find the same kind of care: personal, patient and focused on the whole person.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-light" href="#book">Watch our story</a></div>
+      <div class="sig"><span></span><b>Tony and Anoma Courtney Brown</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="support">
+  <div class="wrap">
+    <div class="head reveal"><div><p class="eyebrow">Support therapies</p><h2 class="h2">More ways we can support you</h2></div></div>
+    <div class="cards4">
+      <a class="scard reveal" href="#book"><div class="img"><img src="assets/astromedicine.jpg" alt="" loading="lazy"></div><h3>Functional AstroMedicine</h3></a>
+      <a class="scard reveal" href="#book"><div class="img"><img src="assets/homeopathy.jpg" alt="" loading="lazy"></div><h3>Homeopathy</h3></a>
+      <a class="scard reveal" href="#book"><div class="img"><img src="assets/prp.jpg" alt="" loading="lazy"></div><h3>PRP therapy</h3></a>
+      <a class="scard reveal" href="#book"><div class="img"><img src="assets/rtt.jpg" alt="" loading="lazy"></div><h3>Rapid Transformational Therapy</h3></a>
+    </div>
+  </div>
+</section>
+
+<section class="section steps-sec">
+  <div class="wrap">
+    <div class="head reveal"><div><p class="eyebrow">How it works</p><h2 class="h2">Three simple steps</h2></div></div>
+    <ol class="steps">
+      <li class="reveal"><span class="num">01</span><h3>Personal consultation</h3><p>Start with a free 10-minute call. We listen to your story and your goals.</p></li>
+      <li class="reveal"><span class="num">02</span><h3>Tailored therapies</h3><p>A holistic plan that combines the therapies that suit you best.</p></li>
+      <li class="reveal"><span class="num">03</span><h3>Ongoing follow-up</h3><p>Regular check-ins, and your plan adapts as you progress.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><p class="eyebrow">Client stories</p><h2 class="h2">Rated 4.9 out of 5</h2></div>
+      <div class="big-rating"><span class="stars">★★★★★</span></div>
+    </div>
+    <div class="reviews">
+      <figure class="review reveal"><blockquote>"A warm but professional welcome."</blockquote><figcaption><img class="avatar" src="assets/sunil.jpg" alt="" loading="lazy">Sunil Arora</figcaption></figure>
+      <figure class="review reveal"><blockquote>"A compassionate, thorough, and holistic approach."</blockquote><figcaption><img class="avatar" src="assets/sarah.jpg" alt="" loading="lazy">Sara Noel</figcaption></figure>
+      <figure class="review reveal"><blockquote>"A fantastic holistic health treatment session."</blockquote><figcaption><span class="avatar txt" aria-hidden="true">JG</span>Jessica Gould</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="principles">
+  <div class="wrap">
+    <div class="reveal"><h3>Prevention first</h3><p>Staying well matters as much as getting well.</p></div>
+    <div class="reveal"><h3>Holistic health</h3><p>Body, mind and lifestyle, treated together.</p></div>
+    <div class="reveal"><h3>Proactive care</h3><p>We plan ahead with you, not just react.</p></div>
+    <div class="reveal"><h3>Patient focus</h3><p>Every plan starts with your story.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head reveal"><div><p class="eyebrow">In the media</p><h2 class="h2">Tony in conversation</h2></div></div>
+    <div class="cards3">
+      <a class="mcard dark reveal" href="#top"><span class="eyebrow">Award</span><h3>Global Man Award 2025, at the Houses of Parliament</h3><span class="link">Read more <span>→</span></span></a>
+      <a class="mcard reveal" href="#top"><span class="eyebrow">Talk</span><h3>Men's mental health, a discussion on Harley Street</h3><span class="link">Read more <span>→</span></span></a>
+      <a class="mcard reveal" href="#top"><span class="eyebrow">Podcast</span><h3>From Depression and Drugs to Holistic Health, with Tony Brown</h3><span class="link">Watch now <span>→</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="book-box">
+    <div class="book-copy reveal">
+      <h2>Start with a free 10-minute call</h2>
+      <p>Pick a time that suits you. You'll get an instant confirmation and a reminder the day before.</p>
+      <ul class="ticks">
+        <li><span style="color:var(--gold-light)">✓</span> No pressure, no obligation</li>
+        <li><span style="color:var(--gold-light)">✓</span> Talk directly with our team</li>
+        <li><span style="color:var(--gold-light)">✓</span> Weekend appointments by arrangement</li>
+      </ul>
+      <a href="tel:+442080900995">Or call us on 020 8090 0995</a>
+    </div>
+    <form class="reveal" id="bookForm" novalidate>
+      <label>Name<input type="text" name="name" autocomplete="name"></label>
+      <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+      <label class="full">Email<input type="email" name="email" autocomplete="email"></label>
+      <label class="full">What would you like help with?
+        <select name="topic"><option>Ongoing health struggles</option><option>Burnout and fatigue</option><option>Fitness and recovery</option><option>Not sure yet</option></select>
+      </label>
+      <button class="btn btn-dark full" type="submit">Choose a call time</button>
+      <p class="form-note full">In the live version, this opens your booking calendar.</p>
+      <div class="form-done" id="formDone" role="status">This is a design concept, so nothing was sent. On the live site, this step opens the booking calendar.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer id="visit">
+  <div class="wrap">
+    <div class="fcols">
+      <div><a class="logo" href="#top"><img src="assets/logo.png" alt="Total Body Health" loading="lazy"></a><p style="margin-top:12px">Integrative therapies in Wimbledon Village.</p></div>
+      <div><h3>Visit</h3><p>30 Homefield Road<br>Wimbledon Village<br>London SW19 4QF</p></div>
+      <div><h3>Hours</h3><p>Monday to Friday, 9am to 6pm<br>Weekends by arrangement</p></div>
+      <div><h3>Contact</h3><p><a href="tel:+442080900995">020 8090 0995</a></p><div class="socials"><a href="#visit">Instagram</a><a href="#visit">Facebook</a><a href="#visit">X</a></div></div>
+    </div>
+    <div class="fbottom"><span>© 2026 Total Body Health Ltd · Concept design by BuildSign</span><span>Our therapies complement, and do not replace, care from your doctor.</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var h=document.getElementById('header');
+  function onScroll(){ h.classList.toggle('scrolled', window.scrollY>8); }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  var btn=document.getElementById('menuBtn'), nav=document.getElementById('mobileNav');
+  btn.addEventListener('click', function(){ var o=nav.classList.toggle('open'); btn.setAttribute('aria-expanded', o); btn.setAttribute('aria-label', o?'Close menu':'Open menu'); });
+  nav.addEventListener('click', function(e){ if(e.target.tagName==='A'){ nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); } });
+  document.getElementById('bookForm').addEventListener('submit', function(e){ e.preventDefault(); document.getElementById('formDone').style.display='block'; });
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }); }, {rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else { els.forEach(function(el){ el.classList.add('in'); }); }
+})();
+</script>
+</body>
+</html>
